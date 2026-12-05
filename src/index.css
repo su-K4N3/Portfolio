@@ -1,0 +1,17 @@
+@import url("https://googleapis.com");
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+html,
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@theme {
+  /* Option A: Make Inter the default sans font everywhere */
+  --font-sans: "Inter", sans-serif;
+
+  /* Option B: Create a dedicated font-inter utility class */
+  --font-inter: "Inter", sans-serif;
+}
